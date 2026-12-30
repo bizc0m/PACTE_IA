@@ -96,3 +96,11 @@ Lis `PACTE_IA.md` pour comprendre les 4 piliers fondamentaux.
 
 **Version 1.0 — Mai 2026**  
 Créé et maintenu par K.reat0r, Ambassadeur du PACTE_IA
+
+## Guide des interfaces
+
+Comparer les motifs par couleur et repérer le groupe correspondant dans la colonne de droite.
+
+![Examiner les badges](docs/screenshots/lore-badges-d7/examiner-les-badges-541636.png)
+
+[Consulter le guide · 2 vues](docs/guide-interfaces.md)
